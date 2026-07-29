@@ -1,5 +1,5 @@
-<h1 align="center">Hi ,I'm Mehdi</h1>
-<h3 align="center">Frontend Developer focused on building responsive, accessible, and performant web applications.</h3>
+<h1 align="center">Hi ,I'm Mehdi🍺🚬</h1>
+<h3 align="center">👨‍💻Frontend Developer focused on building responsive, accessible, and performant web applications.</h3>
 
 ---
 

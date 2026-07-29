@@ -3,31 +3,67 @@
 
 ---
 
-```javascript
-const developer = {
-  name: "Mehdi",
+```react
+interface Developer {
+  name: string;
+  role: string;
+  location: string;
 
   skills: {
-    frontend: ["HTML5", "CSS3", "JavaScript ES6+"],
-    scripting: ["Bash"],
-    tools: ["Git", "VS Code", "Kali Linux", "Figma"],
-    learning: ["TypeScript", "React"],
-  },
+    frontend: string[];
+    programming: string[];
+    tools: string[];
+    learning: string[];
+  };
+}
 
-  currentFocus: "Building interactive web experiences",
+const developer: Developer = {
+  name: "Mehdi",
 
-  currently: [
-  "Building modern frontend projects",
-  "Learning React & TypeScript",
-  ],
+  role: "Frontend Developer",
 
-  sayHi() {
-    return "Always learning. Always building.";
+  location: "🇮🇷🦁☀️⚔️",
+
+  skills: {
+    frontend: [
+      "HTML5",
+      "CSS3",
+      "JavaScript (ES6+)",
+      "TypeScript",
+      "React",
+      "Next.js",
+      "Redux",
+      "Tailwind CSS",
+      "Bootstrap",
+    ],
+
+    programming: [
+      "Python",
+      "Bash",
+    ],
+
+    tools: [
+      "Git",
+      "GitHub",
+      "VS Code",
+      "Figma",
+      "npm",
+      "Yarn",
+    ],
+
+    learning: [
+      "Advanced TypeScript",
+      "Next.js",
+      "Performance Optimization",
+      "Accessibility",
+      "Web Security",
+    ],
   },
 };
 
-console.log(developer.sayHi());
-
+export default function Profile() {
+  return <pre>{JSON.stringify(developer, null, 2)}</pre>;
+}
 ```
 
 ---
@@ -35,7 +71,7 @@ console.log(developer.sayHi());
 ### 🌐 Tech Stack
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,bash,python,react,tailwind,bootstrap,redux,nextjs,regex" />
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,bash,python,react,tailwind,bootstrap,redux,nextjs,regex,vue" />
   </a>
 </p>
 
@@ -44,7 +80,7 @@ console.log(developer.sayHi());
 ### 🛠️ Tools
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=vscode,git,npm,yarn,kali,arch,debian,ubuntu,mint" />
+    <img src="https://skillicons.dev/icons?i=vscode,figma,git,npm,yarn,kali,arch,debian,ubuntu,mint" />
   </a>
 </p>
 

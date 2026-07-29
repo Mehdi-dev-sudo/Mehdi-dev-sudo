@@ -3,7 +3,7 @@
 
 ---
 
-```react
+```javascript
 interface Developer {
   name: string;
   role: string;

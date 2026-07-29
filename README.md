@@ -32,10 +32,19 @@ console.log(developer.sayHi());
 
 ---
 
-### 🛠️ Tech Stack
+### 🌐 Tech Stack
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,git" />
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,bash,python,react,tailwind,bootstrap,redux,nextjs,regex" />
+  </a>
+</p>
+
+---
+
+### 🛠️ Tools
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=vscode,git,npm,yarn,kali,arch,debian,ubuntu,mint" />
   </a>
 </p>
 

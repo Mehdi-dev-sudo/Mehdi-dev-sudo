@@ -1,5 +1,10 @@
 <h1 align="center">Hi ,I'm Mehdi🍺🚬</h1>
-<h3 align="center">👨‍💻Frontend Developer focused on building responsive, accessible, and performant web applications.</h3>
+
+<h2 align="center">Frontend Developer • Co-Founder @ CodeWatch</h2>
+
+<h3 align="center">
+Building responsive, accessible, and high-performance web applications.
+</h3>
 
 ---
 

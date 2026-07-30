@@ -11,8 +11,10 @@ interface Developer {
 
   skills: {
     frontend: string[];
+    styling: string[];
     programming: string[];
     tools: string[];
+    operatingSystems: string[];
     learning: string[];
   };
 }
@@ -33,8 +35,13 @@ const developer: Developer = {
       "React",
       "Next.js",
       "Redux",
+    ],
+
+    styling: [
       "Tailwind CSS",
       "Bootstrap",
+      "jQuery",
+      "Regex",
     ],
 
     programming: [
@@ -48,12 +55,24 @@ const developer: Developer = {
       "VS Code",
       "Figma",
       "npm",
+      "pnpm",
       "Yarn",
+      "Vite",
+      "Postman",
+      "Electron",
+    ],
+
+    operatingSystems: [
+      "Arch Linux",
+      "Kali Linux",
+      "Ubuntu",
+      "Debian",
+      "Linux Mint",
     ],
 
     learning: [
       "Advanced TypeScript",
-      "Next.js",
+      "Vue.js",
       "Performance Optimization",
       "Accessibility",
       "Web Security",
@@ -61,27 +80,29 @@ const developer: Developer = {
   },
 };
 
-export default function Profile() {
-  return <pre>{JSON.stringify(developer, null, 2)}</pre>;
-}
+export default developer;
 ```
 
 ---
 
-### 🌐 Tech Stack
+## 🌐 Frontend Development
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,bash,python,react,tailwind,bootstrap,redux,nextjs,regex,vue" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,jquery,tailwind,bootstrap,regex" />
 </p>
 
----
-
-### 🛠️ Tools
+## ⚙️ Programming
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=vscode,figma,git,npm,yarn,kali,arch,debian,ubuntu,mint" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=python,bash" />
+</p>
+
+## 🛠 Tools
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,npm,pnpm,yarn,vite,postman,electron" />
+</p>
+
+### 🐧 Operating Systems
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=arch,kali,ubuntu,debian,mint" />
 </p>
 
 ---

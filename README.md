@@ -65,6 +65,7 @@ const developer: Developer = {
       "Vite",
       "Postman",
       "Electron",
+      "Docker",
     ],
 
     operatingSystems: [
@@ -102,7 +103,7 @@ export default developer;
 
 ## 🛠 Tools
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,npm,pnpm,yarn,vite,postman,electron" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,npm,pnpm,yarn,vite,postman,electron,docker" />
 </p>
 
 ### 🐧 Operating Systems

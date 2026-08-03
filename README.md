@@ -47,6 +47,8 @@ const developer: Developer = {
       "Bootstrap",
       "jQuery",
       "Regex",
+      "Sass",
+      "Less",
     ],
 
     programming: [
@@ -93,7 +95,7 @@ export default developer;
 
 ## 🌐 Frontend Development
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,jquery,tailwind,bootstrap,regex" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,jquery,tailwind,bootstrap,regex,sass,less" />
 </p>
 
 ## ⚙️ Programming

@@ -123,12 +123,6 @@ export default developer;
 </picture>
 <br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://mehdi-dev-sudo.github.io/GhReadmeStats/svgs/streak-dark.svg">
-  <img src="https://mehdi-dev-sudo.github.io/GhReadmeStats/svgs/streak-default.svg">
-</picture>
-</div>
-
 ---
 
 ### 📬 Let's Connect

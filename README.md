@@ -95,12 +95,17 @@ export default developer;
 
 ## 🌐 Frontend Development
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,jquery,tailwind,bootstrap,regex,sass,less" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,jquery,tailwind,bootstrap,sass,less" />
 </p>
 
-## ⚙️ Programming
+## ⚙️ Backend Development
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,bash" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,bash,php,python,laravel,regex" />
+</p>
+
+## 🗄️ Database
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb" />
 </p>
 
 ## 🛠 Tools

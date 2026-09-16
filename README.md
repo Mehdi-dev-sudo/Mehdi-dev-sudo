@@ -90,10 +90,10 @@ Next.js · Advanced React & TypeScript · Web Performance · Accessibility · Cy
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://mehdi-dev-sudo.github.io/GhReadmeStats/svgs/stats-dark.svg"
+    srcset="https://mehdi-dev-sudo.github.io/gh-readme-stats/svgs/stats-dark.svg"
   />
   <img
-    src="https://mehdi-dev-sudo.github.io/GhReadmeStats/svgs/stats-default.svg"
+    src="https://mehdi-dev-sudo.github.io/gh-readme-stats/svgs/stats-default.svg"
     alt="Mehdi's GitHub Stats"
   />
 </picture>

@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Mehdi 👋</h1>
+<h1 align="center">Hi, I'm Mehdi just a tech👨‍💻</h1>
 
 <h3 align="center">
 Software Engineer · Full-Stack Developer · Co-Founder @ CodeWatch
